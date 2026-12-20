@@ -1,0 +1,11 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "description": "Sample project for CI/CD lab",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js"
+  },
+  "license": "ISC"
+}
